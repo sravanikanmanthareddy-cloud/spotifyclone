@@ -1,0 +1,36 @@
+.failure-container {
+  min-height: 100vh;
+  background: #040306;
+  padding: 30px;
+}
+
+.failure-view {
+  opacity: 1;
+  border-radius: 8px;
+  padding: 20px;
+  height: 454px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+}
+
+.text {
+  font-family: Assistant;
+  font-weight: 700;
+  font-size: 40px;
+  text-align: center;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .image {
+    width: 310px;
+    height: 179px;
+  }
+
+  .text {
+    font-size: 32px;
+  }
+}

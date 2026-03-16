@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+.login-form-container {
+  font-family: 'Roboto';
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://res.cloudinary.com/dd6dk1lbq/image/upload/v1759648198/Group_138_c9vla4.png');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.form-box-container {
+  background-color: #181818;
+  border-radius: 12px;
+  height: 433px;
+  width: 456px;
+  gap: 24px;
+  padding: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .form-box-container {
+    width: 296px;
+    height: 337px;
+    border-radius: 8px;
+  }
+}
+
+.logo-head-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.website-logo {
+  width: 148px;
+  height: 63.87441635131836px;
+}
+
+@media screen and (max-width: 768px) {
+  .website-logo {
+    width: 100.80000305175781px;
+    height: 42px;
+  }
+}
+
+.spotify-heading {
+  color: #ffffff;
+  font-family: 'Assistant';
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+  .spotify-heading {
+    font-size: 28px;
+  }
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.labels {
+  font-family: 'Inter';
+  font-weight: 600;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .labels {
+    font-size: 10px;
+  }
+}
+
+.input-box {
+  width: 408px;
+  height: 52px;
+  opacity: 1px;
+  border-radius: 4px;
+  border: 1px #d9d9d9 solid;
+  background: #d9d9d9;
+  padding: 15px;
+}
+
+@media screen and (max-width: 768px) {
+  .input-box {
+    width: 100%;
+    height: 28px;
+  }
+}
+
+.login-button {
+  width: 100%;
+  height: 48px;
+  opacity: 1px;
+  gap: 8px;
+  border-radius: 8px;
+  padding: 12px 32px;
+  background: #1db954;
+  font-family: 'Assistant';
+  font-weight: 700;
+  font-size: 16px;
+  color: #ffffff;
+  border: 0;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .login-button {
+    width: 93px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.error-message {
+  color: red;
+  font-size: 12px;
+}

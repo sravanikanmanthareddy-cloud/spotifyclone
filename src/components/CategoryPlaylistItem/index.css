@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=HK+Grotesk:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@500;600&display=swap');
+
+.icon {
+  width: 43.99729919433594px;
+  height: 38px;
+  top: 4px;
+  left: 2px;
+  opacity: 1;
+}
+
+.failure-view {
+  opacity: 1;
+  border-radius: 8px;
+  background: #040306;
+  padding: 20px;
+  height: 454px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-text {
+  font-family: 'HK Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.retry-button {
+  height: 32px;
+  opacity: 1;
+  border-radius: 4px;
+  padding: 4px 16px;
+  background-color: #ffffff;
+  color: #171f46;
+  font-family: 'HK Grotesk', sans-serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  outline: none;
+  border: 0;
+}
+
+.success-container {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  cursor: pointer;
+}
+
+.playlist-name-mobile {
+  font-family: 'Assistant', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #af8afc;
+  text-align: center;
+  width: 150px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.playlist-link-container {
+  text-decoration: none;
+}
+
+.playlist-head {
+  font-family: 'Assistant';
+  font-weight: 700;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.thumbnails-image {
+  width: 150px;
+  border-radius: 7px;
+}
+
+.tracks-count {
+  font-family: 'Assistant';
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  color: #64748b;
+}
+
+@media screen and (max-width: 768px) {
+  .playlist-head {
+    font-size: 24px;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .playlist-link-container {
+    display: flex;
+    gap: 10px;
+  }
+
+  .success-container {
+    gap: 25px;
+  }
+
+  .thumbnails-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .playlist-mobile-view-data {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .playlist-name-mobile {
+    font-size: 16px;
+    margin: 0px;
+    padding: 0px;
+  }
+
+  .tracks-count {
+    font-size: 14px;
+    margin-left: 10px;
+  }
+}

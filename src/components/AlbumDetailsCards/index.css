@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=HK+Grotesk:wght@500;600&display=swap');
+
+.playlist-container {
+  background-color: #181818;
+  min-height: 100vh;
+  display: flex;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #181818;
+}
+
+.website-logo-loading {
+  width: 148px;
+  height: 62px;
+  opacity: 1px;
+}
+
+.loading-text {
+  font-family: Assistant, sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+
+.failure-view {
+  opacity: 1;
+  border-radius: 8px;
+  background: #040306;
+  padding: 20px;
+  height: 454px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-text {
+  font-family: 'HK Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.retry-button {
+  height: 32px;
+  opacity: 1;
+  border-radius: 4px;
+  padding: 4px 16px;
+  background-color: #ffffff;
+  color: #171f46;
+  font-family: 'HK Grotesk', sans-serif;
+  letter-spacing: 0%;
+  outline: none;
+  border: 0;
+}
+
+.render-view-container {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.success-view-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.top-container {
+  display: flex;
+  gap: 30px;
+}
+
+.tracklist-mobile-container {
+  display: none;
+}
+
+.playlist-content-container {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+}
+
+.thumbnail-image {
+  width: 230px;
+  border-radius: 10px;
+}
+
+.heading {
+  font-family: Assistant, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  margin: 0;
+  padding: 0;
+}
+
+.name {
+  font-family: Assistant, sans-serif;
+  font-weight: 600;
+  font-size: 80px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  margin: 0;
+  padding: 0;
+}
+
+.author {
+  font-family: Assistant, sans-serif;
+  font-weight: 700;
+}
+
+.tracklist-header,
+.track-row {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 40px 2fr 2fr 80px 2fr 1fr;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.tracklist-header {
+  border-bottom: 1px solid #333;
+  font-weight: 600;
+  font-size: 14px;
+  color: #b3b3b3;
+  text-transform: uppercase;
+}
+
+.tracklist-body {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.track-row {
+  border-bottom: 1px solid #1f1f1f;
+  font-size: 15px;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.track-row:hover {
+  background-color: #303030;
+}
+
+.track-row span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.selectedSong {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.song-name {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0;
+}
+
+.singers {
+  font-size: 12px;
+  color: #a9b9b9;
+  margin: 0;
+}
+
+.volume-icon {
+  font-size: 16px;
+  color: #b3b3b3;
+}
+
+.volume-slider {
+  width: 100px;
+  accent-color: #1db954;
+}
+
+.back {
+  background-color: transparent;
+  border: none;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.button-name {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: #f8fafc;
+}
+
+/* Media Query for Responsiveness */
+@media screen and (max-width: 886px) {
+  .render-view-container {
+    max-width: 1200px;
+    width: 100%;
+  }
+
+  .playlist-container {
+    padding: 20px;
+  }
+
+  .navbar {
+    display: none;
+  }
+
+  .top-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .thumbnail-image {
+    width: 150px;
+  }
+
+  .playlist-content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+.heading {
+  display: none;
+}
+
+.name {
+  font-size: 32px;
+}
+
+.author {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.track-data-mobile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.track-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.track-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.track-name-data {
+  display: block;
+  visibility: visible;
+  color: #9b9b9b;
+  font-size: 12px;
+  font-weight: 600;
+}
+

@@ -1,0 +1,72 @@
+.sidebar {
+  height: 100vh;
+  background-color: #040306;
+  padding: 10px;
+  width: 98px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.logout-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.website-logo {
+  width: 82px;
+  height: 33px;
+}
+
+.logout-button {
+  width: 36px;
+  height: 36px;
+}
+
+.logout-text {
+  font-family: Assistant;
+  font-weight: 600;
+  font-size: 12px;
+  text-align: center;
+  color: #9b9b9b;
+}
+
+.logout {
+  border: 0;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .sidebar {
+    height: 56px;
+    width: 100%;
+    flex-direction: row; /* Switch to horizontal layout */
+    align-items: center;
+    justify-content: space-between; /* logo left, logout right */
+    padding: 0 16px;
+  }
+
+  .website-logo {
+    width: 64px;
+    height: 24px;
+  }
+
+  .logout-container {
+    flex-direction: row; /* make icon and text horizontal */
+    align-items: center;
+    gap: 6px; /* space between icon and text */
+  }
+
+  .logout-button {
+    width: 20px;
+    height: 20px;
+  }
+
+  .logout-text {
+    font-size: 14px;
+  }
+}

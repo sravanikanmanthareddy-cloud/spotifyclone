@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=HK+Grotesk:wght@500;600&display=swap');
+
+.icon {
+  width: 43.99729919433594px;
+  height: 38px;
+  top: 4px;
+  left: 2px;
+  opacity: 1;
+}
+
+.playlist-link {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.failure-view {
+  opacity: 1;
+  border-radius: 8px;
+  background: #040306;
+  padding: 20px;
+  height: 454px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.failure-text {
+  font-family: 'HK Grotesk', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.retry-button {
+  height: 32px;
+  opacity: 1;
+  border-radius: 4px;
+  padding: 4px 16px;
+  background-color: #ffffff;
+  color: #171f46;
+  font-family: 'HK Grotesk', sans-serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  outline: none;
+  border: 0;
+}
+
+.success-container {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px;
+  cursor: pointer;
+}
+
+.playlist-name {
+  font-family: 'Assistant', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #f8fafc;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  width: 150px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #181818;
+}
+
+.loading-view {
+  position: fixed;
+}
+
+.website-logo-loading {
+  width: 148px;
+  height: 62px;
+  top: 447px;
+  left: 646px;
+  opacity: 1;
+}
+
+.loading-text {
+  font-family: 'Assistant';
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .icon {
+    width: 22px;
+    height: 19px;
+    opacity: 1px;
+  }
+
+  .failure-text {
+    font-size: 12px;
+  }
+
+  .retry-button {
+    width: 78px;
+    height: 28px;
+    opacity: 1px;
+    border-radius: 3px;
+    padding: 2px 12px;
+  }
+
+  .success-container {
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .playlist-link {
+    gap: 10px;
+  }
+}

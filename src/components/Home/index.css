@@ -1,0 +1,33 @@
+.home-container {
+  background-color: #181818;
+  min-height: 100vh;
+  display: flex;
+  gap: 70px;
+  width: 100%;
+}
+
+.playlists-main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.playlist-head {
+  font-family: Assistant;
+  font-weight: 700;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 768px) {
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100vw;
+  }
+
+  .playlists-main-container {
+    padding: 30px;
+  }
+}
